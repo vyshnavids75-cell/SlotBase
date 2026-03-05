@@ -1,0 +1,135 @@
+
+.page {
+  min-height: 100vh;
+  background: #0f172a;
+  font-family: var(--font-geist-sans), sans-serif;
+  padding: 6rem 0rem;
+}
+
+.main {
+  width: 100%;
+  padding: 32px 24px;
+}
+
+.welcome {
+  font-size: 24px;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 24px;
+}
+
+.roomCards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.roomCard {
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 18px 16px;
+  border: 1px solid #334155;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.roomName {
+  font-weight: 700;
+  font-size: 14px;
+  color: #e2e8f0;
+  margin: 0 0 12px 0;
+}
+
+.roomStatus {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: default;
+  color: #fff;
+  width: 100%;
+  justify-content: center;
+}
+
+.checkIcon {
+  font-size: 13px;
+}
+
+.dotIcon {
+  font-size: 10px;
+}
+
+.statusAvailable {
+  background: #059669;
+}
+
+.statusInUse {
+  background: #dc2626;
+}
+
+.statusMaintenance {
+  background: #d97706;
+}
+
+
+.bookingsCard {
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 24px;
+  border: 1px solid #334155;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin: 0 0 18px 0;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  table-layout: fixed;
+}
+
+.table th {
+  text-align: left;
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  border-bottom: 1px solid #334155;
+}
+
+.table th { width: 25%; }
+
+.table td {
+  padding: 14px 16px;
+  color: #cbd5e1;
+  border-bottom: 1px solid #253147;
+  vertical-align: middle;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.table td:nth-child(4) {
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover td {
+  background: #263348;
+}
